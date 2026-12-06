@@ -1,0 +1,1994 @@
+{
+  "metadados": {
+    "arquivo_origem": "Etapa2_Matriz_reclassificada_v2_24-11-26.xlsx",
+    "ordem_cronologica": 3,
+    "versao_curta": "Etapa 2 – v2 (24/11/2026)",
+    "fase": "Etapa 2 – Revisão a partir das ressalvas do orientador",
+    "data_referencia": "2026-11-24",
+    "data_criacao_xlsx": "2026-11-24T23:49:21Z",
+    "data_modificacao_xlsx": "2026-11-24T23:49:21Z",
+    "total_abas": 8,
+    "abas": [
+      "Matriz v2",
+      "Ressalvas do orientador",
+      "Comparação v1 × v2",
+      "Trechos retirados",
+      "Legenda",
+      "Síntese",
+      "Dificuldades",
+      "Matriz v1 (23-11)"
+    ],
+    "total_classificacoes": 32,
+    "resumo_alteracoes": "Responde às ressalvas do orientador à Etapa 1: retira 4 trechos sem relação demonstrada com atividades informacionais (Syllabus prop. 80; Magnifica Humanitas §§ 5, 9 e 24), localiza Pio XII (1951) no texto italiano oficial, inclui 11 novos trechos explicitamente informacionais (totalizando 32 classificações) e testa legitimação em 5 categorias."
+  },
+  "abas": {
+    "Matriz v2": {
+      "tipo": "tabela",
+      "titulo": "Etapa 2 – Matriz documental reclassificada, versão 2 (24/11/2026)",
+      "subtitulo": "Nove documentos aprovados na Etapa 1. Atende às ressalvas do orientador: (1) os trechos do discurso de Pio XII (1951) foram localizados no original italiano e a pertinência informacional foi demonstrada por trechos independentes do reconhecimento (06c-06e); (2) a proposição 80 do Syllabus foi retirada, e o mesmo critério foi aplicado aos trechos da Magnifica Humanitas sem relação demonstrada com a informação, substituídos por trechos explicitamente informacionais do texto oficial em português. A versão anterior está preservada na aba \"Matriz v1 (23-11)\"; as diferenças estão nas abas \"Comparação v1 × v2\" e \"Trechos retirados\".",
+      "colunas": [
+        "Nº doc",
+        "ID",
+        "Documento",
+        "Data",
+        "Trecho que fundamenta a análise",
+        "Tradução livre ou observação sobre o texto",
+        "Localização no documento",
+        "Ponto da cadeia informacional",
+        "Modo de atuação",
+        "Legitimação (dimensão transversal)",
+        "Justificativa documental da classificação",
+        "Grau de segurança",
+        "Dificuldade, ambiguidade ou não aplicação",
+        "Classificação na v1 (ponto / modo)",
+        "O que mudou e por quê",
+        "Fonte conferida"
+      ],
+      "registros": [
+        {
+          "Nº doc": 1,
+          "ID": "01a",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"For to adore a picture is one thing, but to learn through the story of a picture what is to be adored is another. For what writing presents to readers, this a picture presents to the unlearned who behold, since in it even the ignorant see what they ought to follow; in it the illiterate read. Hence, and chiefly to the nations, a picture is instead of reading.\"",
+          "Tradução livre ou observação sobre o texto": "\"Uma coisa é adorar uma pintura; outra é aprender, pela história da pintura, o que deve ser adorado. Pois o que a escrita oferece aos que leem, a pintura oferece aos iletrados que a contemplam, porque nela até os ignorantes veem o que devem seguir; nela leem os que não conhecem as letras. Por isso, sobretudo para os gentios, a pintura faz as vezes da leitura.\"",
+          "Localização no documento": "Registrum Epistolarum, livro XI, carta 13 na numeração da tradução NPNF (Reg. XI, 10 na edição crítica); parte central da carta.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "O trecho expõe a função que a Igreja atribui às pinturas nas igrejas: dar aos iletrados acesso ao conteúdo das Escrituras (\"in it the illiterate read\"). A ação manifestada é a da própria Igreja, que contribui diretamente para a apropriação desse conteúdo. Na legitimação, o trecho afirma a validade da imagem como meio de aprendizagem, distinta da adoração.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "O trecho justifica uma prática; não a executa. A execução (a presença das pinturas) é pressuposta pela carta. Pela regra \"não confundir recomendação com execução\", seria possível ler o trecho como orientação ao bispo; mantive participação porque o sujeito da prática descrita é a própria Igreja.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Participação (01a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 1,
+          "ID": "01b",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"And indeed in that you forbade them to be adored, we altogether praise you; but we blame you for having broken them.\"",
+          "Tradução livre ou observação sobre o texto": "\"E, de fato, por teres proibido que fossem adoradas, nós te louvamos inteiramente; mas te censuramos por tê-las quebrado.\"",
+          "Localização no documento": "Mesma carta, trecho inicial (repreensão a Sereno).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O papa censura a destruição das imagens: com autoridade hierárquica sobre o bispo, determina que os suportes continuem disponíveis aos fiéis.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A obrigatoriedade decorre da relação hierárquica (papa e bispo), e não de uma ordem explícita no trecho. É controle exercido dentro da hierarquia, e não sobre outros atores.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Controle (01b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 1,
+          "ID": "01c",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"And indeed in that you forbade them to be adored, we altogether praise you; but we blame you for having broken them.\"",
+          "Tradução livre ou observação sobre o texto": "\"E, de fato, por teres proibido que fossem adoradas, nós te louvamos inteiramente; mas te censuramos por tê-las quebrado.\"",
+          "Localização no documento": "Mesma carta, trecho inicial (repreensão a Sereno).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "Ao aprovar a proibição da adoração, o papa fixa o modo legítimo de recepção das imagens (aprender, não adorar): determina como os fiéis devem se apropriar delas.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "Mesma ressalva da 01b quanto à obrigatoriedade implícita.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Controle (01c)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 2,
+          "ID": "02a",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "Data": "03/09/1759",
+          "Trecho que fundamenta a análise": "Contexto: \"exundante per effraenem philosophandi, scribendique licentiam fallacium, impiarumque doctrinarum illuvie, fides quoque ipsa [...] impudentissime oppugnatur\". Juízo: \"opus praedictum [...] tamquam continens doctrinam, atque propositiones falsas, perniciosas, & scandolosas, ad incredulitatem, & religionis contemptum inducentes, morum corruptelae, atque impietati viam facile aperientes damnamus, ac reprobamus\".",
+          "Tradução livre ou observação sobre o texto": "Contexto: \"transbordando, pela desenfreada licença de filosofar e de escrever, uma enxurrada de doutrinas falaciosas e ímpias, a própria fé [...] é atacada da maneira mais impudente\". Juízo: \"condenamos e reprovamos a referida obra [...] como contendo doutrina e proposições falsas, perniciosas e escandalosas, que induzem à incredulidade e ao desprezo da religião e abrem facilmente caminho à corrupção dos costumes e à impiedade\".",
+          "Localização no documento": "Corpo do breve (sem numeração): o contexto está no meio do texto (lamento pelos \"Nostra tempora\"); o juízo, na parte dispositiva, logo após \"Motu proprio, atque ex certa scientia\".",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "O breve qualifica as proposições da obra como falsas e indutoras de incredulidade e a situa numa \"licença desenfreada de filosofar e de escrever\" que ataca a fé. Contesta as posições e a pretensão de autoridade dos enciclopedistas e orienta como a obra deve ser recebida pelos fiéis.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "O ponto também poderia ser produção (o juízo incide sobre o conteúdo elaborado por outros). Escolhi apropriação porque o juízo se dirige à recepção da obra pelos fiéis.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Disputa (02a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://encyclopedie.uchicago.edu/conflicts-surrounding-the-encyclop%C3%A9die/Encyclical%20of%20Pope%20Clement%20XIII%20Ut%20Primum (texto latino transcrito pela ARTFL; PDF enviado pelo autor em 16/11/2026)"
+        },
+        {
+          "Nº doc": 2,
+          "ID": "02b",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "Data": "03/09/1759",
+          "Trecho que fundamenta a análise": "\"ipsumque legi, retineri, & quocumque etiam idiomate describi prohibemus omnibus & singulis Christifidelibus [...] sub poena excommunicationis majoris quoad personas saeculares, quo vero ad Ecclesiasticas, etiam regulares sub poena suspensionis a Divinis ipso facto [...] incurrendis\"; \"Mandantes omnibus & singulis Christifidelibus [...] qui ejusdem opus apud se habuerint [...] locorum Ordinariis, vel haereticae pravitatis Inquisitoribus, seù eorum Vicariis tradere teneantur, qui exempla sibi tradita illico flammis abolenda curent.\" \"opus praedictum ubicumque, & quocumque idiomate, etiam cum notis, seu declarationibus, ac correctionibus quibuscumque hactenus impressum, aut imposterum imprimendum [...] damnamus\"; \"[...] & quocumque etiam idiomate describi prohibemus\".",
+          "Tradução livre ou observação sobre o texto": "\"e proibimos a todos e a cada um dos fiéis que ela seja lida, conservada ou copiada em qualquer língua [...] sob pena de excomunhão maior, para os leigos, e, para os eclesiásticos, mesmo regulares, de suspensão a divinis, incorridas ipso facto\"; \"ordenando a todos e a cada um dos fiéis [...] que tiverem consigo a obra [...] que sejam obrigados a entregá-la aos Ordinários locais ou aos Inquisidores da depravação herética, ou a seus vigários, que cuidem de destruir imediatamente pelo fogo os exemplares entregues.\" \"condenamos a referida obra, onde quer que e em qualquer língua, mesmo com notas, declarações ou correções quaisquer, já impressa ou que venha a ser impressa\"; \"[...] e proibimos que seja copiada em qualquer língua\".",
+          "Localização no documento": "Parte dispositiva, logo após o juízo de condenação; cláusula seguida de \"In contrarium facientibus non obstantibus quibuscumque\".",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O breve proíbe ler, conservar e copiar a obra em qualquer língua, inclusive edições futuras e anotadas, e obriga a entregar os exemplares para que sejam queimados, sob pena de excomunhão ou suspensão. São determinações obrigatórias sobre a reprodução e a disponibilização da obra.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação. A obrigatoriedade vale para os fiéis, que estão sujeitos às penas canônicas.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Controle (02b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://encyclopedie.uchicago.edu/conflicts-surrounding-the-encyclop%C3%A9die/Encyclical%20of%20Pope%20Clement%20XIII%20Ut%20Primum (texto latino transcrito pela ARTFL; PDF enviado pelo autor em 16/11/2026)"
+        },
+        {
+          "Nº doc": 3,
+          "ID": "03a",
+          "Documento": "Pio IX. Syllabus errorum",
+          "Data": "08/12/1864",
+          "Trecho que fundamenta a análise": "Proposição condenada: \"Moreover, it is false that the civil liberty of every form of worship, and the full power, given to all, of overtly and publicly manifesting any opinions whatsoever and thoughts, conduce more easily to corrupt the morals and minds of the people, and to propagate the pest of indifferentism.\"",
+          "Tradução livre ou observação sobre o texto": "Proposição condenada: \"Além disso, é falso que a liberdade civil de todo culto e o pleno poder, concedido a todos, de manifestar aberta e publicamente quaisquer opiniões e pensamentos conduzam mais facilmente à corrupção dos costumes e dos espíritos dos povos e à propagação da peste do indiferentismo.\"",
+          "Localização no documento": "Seção X (\"Errors having reference to modern liberalism\"), proposição 79.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "Ao condenar a tese de que a livre manifestação pública de opiniões não corrompe os costumes, o documento contesta uma posição do liberalismo sobre a circulação das ideias. Não estabelece nenhuma determinação sobre essa circulação.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A condenação obriga os fiéis a rejeitar a proposição, mas não determina nada sobre atividades informacionais (não proíbe publicar nem ler). Por isso a classificei como disputa, e não como controle. É preciso confirmar se o critério da obrigatoriedade se aplica à atividade informacional ou à adesão doutrinal.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Disputa (03a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://paris19.sitehost.iu.edu/Day10%20Culture%20Wars/Syllabus_of_Errors.html (mesma tradução da edição EWTN citada no artigo)"
+        },
+        {
+          "Nº doc": 5,
+          "ID": "05a",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "Data": "12/08/1950",
+          "Trecho que fundamenta a análise": "§ 36: o Magistério não proíbe a pesquisa sobre a doutrina da evolução \"in as far as it inquires into the origin of the human body as [...] arising from already existing and living matter\", pois \"the Catholic faith demands us to hold that they [as almas] are immediately created by God\".",
+          "Tradução livre ou observação sobre o texto": "§ 36: o Magistério não proíbe a pesquisa \"enquanto investiga a origem do corpo humano como [...] proveniente de matéria viva já existente\", pois \"a fé católica nos obriga a sustentar que as almas são criadas imediatamente por Deus\".",
+          "Localização no documento": "§ 36 (DH 3896).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "O documento permite a pesquisa e a discussão sobre a evolução do corpo humano, mas sob condições doutrinais obrigatórias (a criação imediata das almas). Estabelece o que os católicos podem pesquisar e sustentar.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "É uma permissão com condições, e não uma proibição. Classifiquei como controle porque as condições são obrigatórias para os destinatários.",
+          "Classificação na v1 (ponto / modo)": "Produção / Controle (05a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://inters.org/node/452 (tradução inglesa de DH 3896-3897; o artigo cita a versão portuguesa do vatican.va)"
+        },
+        {
+          "Nº doc": 5,
+          "ID": "05b",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "Data": "12/08/1950",
+          "Trecho que fundamenta a análise": "§ 36: \"provided that all are ready to yield to the judgment of the Church\". § 37 (sobre o poligenismo): \"the sons of the Church in no way enjoy such freedom\".",
+          "Tradução livre ou observação sobre o texto": "§ 36: \"desde que todos estejam dispostos a submeter-se ao juízo da Igreja\". § 37: \"os filhos da Igreja de modo algum gozam de tal liberdade\".",
+          "Localização no documento": "§ 36, cláusula final, e § 37, primeira frase (DH 3896-3897).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "O documento reserva à Igreja o juízo final e nega aos fiéis a liberdade de aderir ao poligenismo: determina o que pode ser tomado como verdadeiro.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "A obrigação vale para os fiéis, e não para a comunidade científica.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Controle (05b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://inters.org/node/452 (tradução inglesa de DH 3896-3897; o artigo cita a versão portuguesa do vatican.va)"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06a",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "Seção D) «Il principio nel tempo», item 1: o trabalho sobre as galáxias «portò al significante risultato — per quanto temperato da riserve — che questi lontani sistemi di galassie [...]». Seção E) «Lo stato e la qualità della materia originaria»: os estudiosos modernos «stimano l'idea della creazione dell'universo del tutto conciliabile con la loro concezione scientifica».",
+          "Tradução livre ou observação sobre o texto": "«levou ao resultado significativo — ainda que temperado por reservas — de que esses distantes sistemas de galáxias [...]»; «consideram a ideia da criação do universo inteiramente conciliável com sua concepção científica».",
+          "Localização no documento": "Original italiano: seção D, item 1; seção E, parágrafo iniciado por «Ciò nonostante» (¶ 36 e ¶ 46 na tradução EWTN usada na v1).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa documental da classificação": "O papa admite a validade de resultados da cosmologia e de juízos da comunidade científica e os incorpora ao próprio discurso.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "O reconhecimento vem com reservas expressas no próprio texto («per quanto temperato da riserve»; seção E: «i fatti fin qui accertati non sono argomento di prova assoluta»).",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Reconhecimento (06a)",
+          "O que mudou e por quê": "Trechos localizados no original italiano, por seção, como pediu o orientador; classificação mantida.",
+          "Fonte conferida": "Texto italiano oficial (vatican.va, Discorso ai Cardinali, ai Legati delle Nazioni estere e ai Soci della Pontificia Accademia delle Scienze, 22/11/1951), conferido na reprodução impressa disponível em https://isidore.co/misc/Res%20pro%20Deo/Other%20Documents/Pius%20XII%20speech%20on%20modern%20physics.pdf"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06b",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "Seção «Conclusione»: «[...] confermando con la concretezza propria delle prove fisiche la contingenza dell'universo e la fondata deduzione [...]». «La creazione nel tempo, quindi; e perciò un Creatore; dunque Dio!»",
+          "Tradução livre ou observação sobre o texto": "«[...] confirmando, com a concretude própria das provas físicas, a contingência do universo e a fundada dedução [...]». «A criação no tempo, portanto; e por isso um Criador; logo, Deus!»",
+          "Localização no documento": "Original italiano: seção «Conclusione», primeiro e segundo parágrafos (¶ 50-51 na tradução EWTN).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Não se enquadra",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "O papa transfere a validade reconhecida aos resultados científicos para uma tese teológica.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhum modo capta o uso da autoridade de outros atores para legitimar a própria doutrina (concordismo). O reconhecimento está na 06a; a transferência aparece só na dimensão da legitimação.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Não se enquadra (06b)",
+          "O que mudou e por quê": "Trecho localizado no original italiano; classificação mantida.",
+          "Fonte conferida": "Texto italiano oficial (vatican.va, Discorso ai Cardinali, ai Legati delle Nazioni estere e ai Soci della Pontificia Accademia delle Scienze, 22/11/1951), conferido na reprodução impressa disponível em https://isidore.co/misc/Res%20pro%20Deo/Other%20Documents/Pius%20XII%20speech%20on%20modern%20physics.pdf"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06c",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "Seção «Natura e fondamenti delle prove della esistenza di Dio»: «Sembra quindi proficuo riesaminare sulla base delle nuove scoperte scientifiche le classiche prove dell'Angelico, [...]».",
+          "Tradução livre ou observação sobre o texto": "«Parece, portanto, proveitoso reexaminar, com base nas novas descobertas científicas, as provas clássicas do Angélico [Tomás de Aquino] [...]».",
+          "Localização no documento": "Original italiano: seção «Natura e fondamenti delle prove della esistenza di Dio», primeiro parágrafo.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa documental da classificação": "O discurso anuncia e realiza uma ação informacional da própria Igreja: reinterpretar resultados científicos recentes à luz das provas clássicas. A Igreja contribui diretamente para a recepção e a interpretação desse conhecimento junto ao seu público.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A classificação decorre do conteúdo (o discurso executa a reinterpretação), e não do fato de o discurso ter sido proferido (regra 7). A alternativa é \"não se enquadra\": a reinterpretação tem finalidade apologética, não informativa.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha. Responde à ressalva do orientador: demonstra a pertinência informacional do documento independentemente do reconhecimento.",
+          "Fonte conferida": "Texto italiano oficial (vatican.va, Discorso ai Cardinali, ai Legati delle Nazioni estere e ai Soci della Pontificia Accademia delle Scienze, 22/11/1951), conferido na reprodução impressa disponível em https://isidore.co/misc/Res%20pro%20Deo/Other%20Documents/Pius%20XII%20speech%20on%20modern%20physics.pdf"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06d",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "Abertura do discurso (antes dos subtítulos): «la scienza vera, contrariamente ad avventate affermazioni del passato, quanto più avanza, tanto maggiormente scopre Dio, [...]».",
+          "Tradução livre ou observação sobre o texto": "«a verdadeira ciência, contrariamente a afirmações temerárias do passado, quanto mais avança, tanto mais descobre Deus [...]».",
+          "Localização no documento": "Original italiano: parágrafos de abertura, antes de «Natura e fondamenti delle prove della esistenza di Dio».",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "O papa contesta interpretações anteriores segundo as quais o avanço da ciência afastaria Deus: disputa a interpretação do conhecimento científico.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "O trecho não nomeia os autores das \"afirmações temerárias\"; a contestação incide sobre uma interpretação difusa, e não sobre um ator identificado.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha. Também demonstra a pertinência informacional do documento sem depender do reconhecimento.",
+          "Fonte conferida": "Texto italiano oficial (vatican.va, Discorso ai Cardinali, ai Legati delle Nazioni estere e ai Soci della Pontificia Accademia delle Scienze, 22/11/1951), conferido na reprodução impressa disponível em https://isidore.co/misc/Res%20pro%20Deo/Other%20Documents/Pius%20XII%20speech%20on%20modern%20physics.pdf"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06e",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "Seção E) «Lo stato e la qualità della materia originaria»: a ciência natural, sobre a origem do universo, «dichiara lealmente di trovarsi dinanzi ad un enigma insolubile». «È ben vero che si esigerebbe troppo dalla scienza naturale come tale; ma è anche certo che più profondamente [...]».",
+          "Tradução livre ou observação sobre o texto": "a ciência natural «declara lealmente encontrar-se diante de um enigma insolúvel». «É bem verdade que se exigiria demais da ciência natural como tal; mas também é certo que mais profundamente [...]».",
+          "Localização no documento": "Original italiano: seção E, segundo parágrafo da página em que se inicia a seção.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Delimita a autoridade de outros",
+          "Justificativa documental da classificação": "O papa delimita a competência da ciência natural: sobre a origem do universo, ela não responde, e a resposta cabe à reflexão filosófica. Contesta a pretensão de que a ciência natural seja a instância competente para essa questão.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade, ambiguidade ou não aplicação": "O papa atribui o limite à própria ciência («dichiara lealmente»), o que também permitiria ler o trecho como reconhecimento de uma posição externa. A dimensão da legitimação exigiu um valor novo (\"delimita a autoridade de outros\").",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha. Mostra uma ação de legitimação diferente do reconhecimento: a delimitação da competência alheia.",
+          "Fonte conferida": "Texto italiano oficial (vatican.va, Discorso ai Cardinali, ai Legati delle Nazioni estere e ai Soci della Pontificia Accademia delle Scienze, 22/11/1951), conferido na reprodução impressa disponível em https://isidore.co/misc/Res%20pro%20Deo/Other%20Documents/Pius%20XII%20speech%20on%20modern%20physics.pdf"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07a",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 3: \"an inherent right of the Church to have at its disposal and to employ any of these media\".",
+          "Tradução livre ou observação sobre o texto": "§ 3: \"um direito inerente da Igreja de dispor de qualquer desses meios e de utilizá-los\".",
+          "Localização no documento": "§ 3.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O decreto afirma o direito da Igreja de dispor dos meios de comunicação e de usá-los, isto é, de contribuir diretamente para a circulação.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade, ambiguidade ou não aplicação": "O trecho afirma um direito; não executa a ação. Pela regra \"não confundir recomendação com execução\", a afirmação de um direito não é contribuição direta. A alternativa é \"não se enquadra\": a tipologia não tem categoria para reivindicação de direitos.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Participação (07a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07b",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 5: \"men have a right to information\" [...] \"the news itself that is communicated should always be true and complete\". § 6: \"all must hold to the absolute primacy of the objective moral order\".",
+          "Tradução livre ou observação sobre o texto": "§ 5: \"os homens têm direito à informação\" [...] \"a própria notícia comunicada deve ser sempre verdadeira e completa\". § 6: \"todos devem sustentar a primazia absoluta da ordem moral objetiva\".",
+          "Localização no documento": "§ 5 e § 6.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O decreto estabelece critérios (veracidade, integridade, primazia da ordem moral) para quem produz e difunde notícias, sem prever determinações sancionáveis.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "Para os católicos, as normas conciliares têm autoridade doutrinal; para os comunicadores em geral, são recomendações. A obrigatoriedade depende do destinatário considerado.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Orientação normativa (07b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07c",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 12: o poder civil tem \"the duty of protecting and safeguarding true and just freedom of information\" e deve \"exercise a fitting and careful watch lest grave damage befall public morals\"; \"Such vigilance in no wise restricts the freedom of individuals or groups\".",
+          "Tradução livre ou observação sobre o texto": "§ 12: o poder civil tem \"o dever de proteger e salvaguardar a verdadeira e justa liberdade de informação\" e deve \"exercer uma vigilância adequada e cuidadosa para que os costumes públicos não sofram grave dano\"; \"tal vigilância de modo algum restringe a liberdade dos indivíduos ou grupos\".",
+          "Localização no documento": "§ 12.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "A Igreja não determina nada ao Estado: recomenda-lhe proteger a liberdade de informação e exercer vigilância. A ação recomendada (vigilância estatal) seria controle, mas o que se classifica é a ação da Igreja, que é uma recomendação.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Orientação normativa (07c)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07d",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 14: \"a truly Catholic press should be set up and encouraged\"; o decreto também recomenda apoiar \"the production and showing of films that have value as decent entertainment\".",
+          "Tradução livre ou observação sobre o texto": "§ 14: \"deve-se criar e estimular uma imprensa verdadeiramente católica\"; e apoiar \"a produção e a exibição de filmes que tenham valor como entretenimento digno\".",
+          "Localização no documento": "§ 14.",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O decreto recomenda criar e estimular uma imprensa católica e apoiar a produção de filmes; não executa essa produção.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação.",
+          "Classificação na v1 (ponto / modo)": "Produção / Orientação normativa (07d)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 8,
+          "ID": "08a",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "Data": "31/10/1992",
+          "Trecho que fundamenta a análise": "§ 9: \"die weitergehende Auseinandersetzung erst 1820, und zwar mit dem Imprimatur für das Werk des Kanonikus Settele, geendet hat\". § 12: \"Der Irrtum der Theologen von damals bestand dagegen am Festhalten an der Zentralstellung der Erde\".",
+          "Tradução livre ou observação sobre o texto": "§ 9: \"o debate mais amplo só terminou em 1820, com o imprimatur para a obra do cônego Settele\". § 12: \"o erro dos teólogos de então consistiu, ao contrário, em apegar-se à posição central da Terra\".",
+          "Localização no documento": "§ 9 e § 12.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa documental da classificação": "O papa admite o erro dos teólogos que se apegaram ao geocentrismo e reconhece que a questão foi resolvida fora da Igreja: admite a validade de um conhecimento externo.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação. O § 9 registra que o caso terminou com um imprimatur (1820), um ato de controle da circulação; esse ato é narrado, não praticado pelo documento.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Reconhecimento (08a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "Tradução alemã do discurso (Universidade de Friburgo): https://unifr.ch/orthodoxia/de/assets/public/Lehre/Galilei - FS2022/Johannes-Paul-II_Galilei.pdf ; o artigo cita o original italiano do vatican.va"
+        },
+        {
+          "Nº doc": 8,
+          "ID": "08b",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "Data": "31/10/1992",
+          "Trecho que fundamenta a análise": "§ 10: \"Ein tragisches gegenseitiges Unverständnis wurde als Folge eines grundsätzlichen Gegensatzes von Wissen und Glauben hingestellt\".",
+          "Tradução livre ou observação sobre o texto": "§ 10: \"Uma trágica incompreensão recíproca foi apresentada como consequência de uma oposição fundamental entre saber e fé\".",
+          "Localização no documento": "§ 10.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "O papa contesta a interpretação do caso Galileu como prova de uma oposição de princípio entre saber e fé.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A disputa incide sobre uma interpretação histórica (a memória do caso), e não sobre o conhecimento científico. Classifiquei o ponto como apropriação (interpretação de um episódio), mas ele não envolve registros informacionais específicos.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Disputa (08b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "Tradução alemã do discurso (Universidade de Friburgo): https://unifr.ch/orthodoxia/de/assets/public/Lehre/Galilei - FS2022/Johannes-Paul-II_Galilei.pdf ; o artigo cita o original italiano do vatican.va"
+        },
+        {
+          "Nº doc": 9,
+          "ID": "09a",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "Data": "22/10/1996",
+          "Trecho que fundamenta a análise": "§ 4: \"new knowledge has led to the recognition of the theory of evolution as more than a hypothesis\".",
+          "Tradução livre ou observação sobre o texto": "§ 4: \"novos conhecimentos levaram ao reconhecimento da teoria da evolução como mais que uma hipótese\".",
+          "Localização no documento": "§ 4.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa documental da classificação": "O papa admite que novos conhecimentos elevaram a teoria da evolução acima do estatuto de hipótese: reconhece a validade de um conhecimento produzido pela comunidade científica.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Há duas traduções inglesas em circulação; a edição citada no artigo traz a forma usada aqui.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Reconhecimento (09a)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/JPII-Truth-Cannot-Contradict-Truth.pdf (edição citada no artigo)"
+        },
+        {
+          "Nº doc": 9,
+          "ID": "09b",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "Data": "22/10/1996",
+          "Trecho que fundamenta a análise": "§ 5: teorias que \"consider the spirit as emerging from the forces of living matter\" [...] são incompatíveis com a verdade sobre o homem.",
+          "Tradução livre ou observação sobre o texto": "§ 5: teorias que \"consideram o espírito como emergente das forças da matéria viva\" [...] são incompatíveis com a verdade sobre o homem.",
+          "Localização no documento": "§ 5.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "O documento contesta as interpretações filosóficas materialistas da evolução, declarando-as incompatíveis com a verdade sobre o homem.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "Se a declaração de incompatibilidade for tomada como determinação doutrinal obrigatória para os fiéis, a classificação seria controle. A mensagem a uma academia, porém, não tem forma dispositiva.",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Disputa (09b)",
+          "O que mudou e por quê": "Sem mudança.",
+          "Fonte conferida": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/JPII-Truth-Cannot-Contradict-Truth.pdf (edição citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12a",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 10: a encíclica alerta contra a «pretensão de uma linguagem única – mesmo digital – dedicada a traduzir tudo em dados e desempenhos».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português (citado no artigo).",
+          "Localização no documento": "§ 10 (imagem de Babel).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "A encíclica contesta a pretensão de traduzir tudo em dados e desempenhos, isto é, um modo de elaborar registros sobre o humano.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "O ponto poderia ser apropriação (o modo de interpretar o humano). Escolhi produção porque a pretensão criticada é a de converter a realidade em dados.",
+          "Classificação na v1 (ponto / modo)": "Produção / Disputa (12d)",
+          "O que mudou e por quê": "Sem mudança de classificação; nova numeração e trecho no texto oficial em português.",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12b",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 25: «A compreensão da verdade enquanto dom a ser partilhado, e não posse a ser reivindicada, liberta a Igreja da tentação do saudosismo de formas de ser baseadas no poder.» [...] «para reencontrar o caminho evangélico do anúncio afável e da verdade que não deve ser imposta.» [...] «a verdade do Evangelho não se impõe de cima, mas cresce no tempo».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 25.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Delimita a própria autoridade",
+          "Justificativa documental da classificação": "O parágrafo orienta o modo como a própria Igreja deve difundir sua mensagem: o anúncio afável, sem imposição. É uma recomendação sobre a circulação do conteúdo que a Igreja comunica, acompanhada da renúncia à posse da verdade.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A relação com a informação depende de tratar o anúncio do Evangelho como difusão de conteúdo; a verdade em questão é a do Evangelho, e não informação factual. A recomendação é dirigida à própria Igreja (autorregulação), caso que as definições não preveem.",
+          "Classificação na v1 (ponto / modo)": "Não se enquadra / Não se enquadra (12f)",
+          "O que mudou e por quê": "Com a leitura do parágrafo inteiro no texto oficial, a relação com a informação ficou demonstrada (o anúncio). A linha deixa de depender só da legitimação, como pede a ressalva do orientador sobre a proposição 80.",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12c",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 71: «A subsidiariedade exige que tais processos não sejam impostos a partir de cima, de modo opaco e unilateral, [...]» [...] «cada um dos grandes atores económicos e tecnológicos que exercem um poder real [...] que definem condições de acesso, regras de visibilidade, formas de relação» [...] «transparência sobre os algoritmos, acesso equitativo aos dados, instrumentos de recurso».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 71.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto identifica os atores que definem as condições de acesso e as regras de visibilidade e recomenda, pelo princípio da subsidiariedade, transparência sobre os algoritmos e acesso equitativo aos dados, sem caráter obrigatório.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação.",
+          "Classificação na v1 (ponto / modo)": "Circulação / Orientação normativa, provável (12e)",
+          "O que mudou e por quê": "Grau elevado: o texto oficial nomeia explicitamente algoritmos, dados, acesso e visibilidade.",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12d",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 99: os sistemas de IA «Podem imitar linguagens, comportamentos, avaliações, podem simular empatia ou entendimento, mas não compreendem o que produzem».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 99 (seção «A inteligência artificial»).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa documental da classificação": "O trecho contesta a atribuição de compreensão aos sistemas de IA: eles produzem linguagem e avaliações sem compreender o que produzem.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "O alvo da contestação é uma representação difundida da IA, e não a posição de um ator identificado. O trecho também pode ser lido como simples constatação.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (produção de linguagem pela IA).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12e",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 100: os sistemas de IA «podem habituar-nos a delegar em demasia e a procurar respostas prontas, enfraquecendo a própria opinião e a criatividade»; «devem ser devidamente considerados, em particular, três aspectos».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 100 (seção «Uma ajuda preciosa que requer atenção»).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto descreve o risco de delegação na apropriação da informação (respostas prontas) e recomenda a quem usa a IA que considere três aspectos.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A primeira frase é constatação; a recomendação está na seguinte. Os três aspectos não foram transcritos nesta matriz.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (recepção de respostas da IA).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12f",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 105: «Em muitos casos, contudo, os processos internos que conduzem a um resultado podem ser pouco transparentes»; «é essencial que as responsabilidades sejam claras em todas as etapas».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 105 (seção «Responsabilidade, transparência e gestão da IA»).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto recomenda que as responsabilidades sejam claras em todas as etapas dos sistemas que geram resultados, sem estabelecer obrigação.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "O ponto \"produção\" depende de tratar os resultados dos sistemas de IA como registros informacionais.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (transparência dos processos que geram resultados).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12g",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 132: «A desinformação não surge com a IA, embora nela encontre hoje um poderoso multiplicador.» As ferramentas «são frequentemente utilizadas para construir narrativas distorcidas». «Só a busca partilhada da verdade factual, assumida como bem comum [...]».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 132 (seção «Verdade e democracia»).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto trata da circulação de informação falsa e propõe como princípio a busca partilhada da verdade factual como bem comum.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade, ambiguidade ou não aplicação": "O trecho é sobretudo diagnóstico; a orientação está no princípio enunciado, sem destinatário nem recomendação explícita. A alternativa é \"não se enquadra\". Na legitimação, afirma um critério de validade comum (a verdade factual), e não a validade de um conhecimento próprio: o vocabulário da coluna J não tem esse valor.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (desinformação).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12h",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 137: «A nossa primeira tarefa consiste em não demonizar nem idolatrar os instrumentos»; é preciso «estabelecer normas que tornem mais transparentes as lógicas de seleção e amplificação dos conteúdos».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 137 (seção «Por uma ecologia da comunicação»).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto recomenda que os poderes públicos estabeleçam normas sobre a seleção e a amplificação de conteúdos. A Igreja não estabelece a norma; recomenda que outros a estabeleçam.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "A ação recomendada (normas públicas) seria controle por terceiros; a ação classificada é a da Igreja.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (seleção e amplificação de conteúdos).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12i",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 137: [é preciso] «o formar para a utilização correta e crítica das ferramentas digitais, da IA».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 137 (seção «Por uma ecologia da comunicação»).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto recomenda à escola e à família formar para o uso correto e crítico da IA, isto é, para a apropriação da informação mediada por esses instrumentos.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (formação para o uso da IA).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12j",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 138: «Também as comunidades cristãs devem empenhar-se numa comunicação transparente e na busca fiel da verdade dos factos.» «Assistimos com vergonha à difícil descoberta de verdades dolorosas»; «a vigilância e a transparência são, em primeiro lugar, uma grave responsabilidade da própria Igreja».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 138 (seção «Por uma ecologia da comunicação»).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Delimita a própria autoridade",
+          "Justificativa documental da classificação": "O texto recomenda às comunidades cristãs comunicação transparente e busca da verdade dos fatos, e reconhece falhas da própria Igreja nesse campo.",
+          "Grau de segurança": "Provável",
+          "Dificuldade, ambiguidade ou não aplicação": "A recomendação é dirigida à própria Igreja (autorregulação). O reconhecimento de \"verdades dolorosas\" refere-se a falhas próprias, que a categoria \"reconhecimento\" (validade externa) não cobre.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (comunicação da própria Igreja).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12k",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 140: «Educar para o uso da IA implica, portanto, educar para decidir quando e em que situações não a utilizar.» «Devemos educar-nos ao jejum da IA e proteger os nossos jovens».",
+          "Tradução livre ou observação sobre o texto": "Texto oficial em português.",
+          "Localização no documento": "§ 140 (seção «Uma aliança educativa para a era digital»).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa documental da classificação": "O texto recomenda educar para decidir quando não usar a IA, orientando a apropriação da informação mediada por esses sistemas.",
+          "Grau de segurança": "Firme",
+          "Dificuldade, ambiguidade ou não aplicação": "Nenhuma quanto à classificação.",
+          "Classificação na v1 (ponto / modo)": "(nova)",
+          "O que mudou e por quê": "Nova linha: trecho explicitamente informacional (educação para o uso da IA).",
+          "Fonte conferida": "Texto oficial em português (vatican.va): https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Carta%20Enc%C3%ADclica%20do%20Santo%20Padre%20Le%C3%A3o%20XIV%20Magnifica%20Humanitas%20%2815%20de%20maio%20de%202026%29.pdf"
+        }
+      ]
+    },
+    "Ressalvas do orientador": {
+      "tipo": "tabela",
+      "titulo": "Ressalvas do orientador à Etapa 1 e como foram tratadas",
+      "colunas": [
+        "Ressalva",
+        "O que foi feito",
+        "Linhas"
+      ],
+      "registros": [
+        {
+          "Ressalva": "Discurso de Pio XII (1951): confirmar a localização dos trechos no documento original e demonstrar sua pertinência, independentemente da possibilidade de classificá-los na categoria Reconhecimento.",
+          "O que foi feito": "Os trechos foram localizados no texto italiano oficial (vatican.va), pelas seções do próprio discurso (D «Il principio nel tempo»; E «Lo stato e la qualità della materia originaria»; «Conclusione»), e a correspondência com a numeração da tradução EWTN usada na v1 foi registrada. A pertinência informacional foi demonstrada por três trechos que não dependem do reconhecimento: o discurso anuncia e realiza a reinterpretação de descobertas científicas (06c, participação na apropriação), contesta interpretações anteriores sobre ciência e religião (06d, disputa) e delimita a competência da ciência natural sobre a questão da origem (06e, disputa, duvidosa). O discurso trata, portanto, da recepção e da interpretação do conhecimento científico pela Igreja, o que atende ao critério de pertinência informacional.",
+          "Linhas": "06a-06e"
+        },
+        {
+          "Ressalva": "Syllabus errorum (1864): reavaliar a inclusão da proposição 80. A legitimação é uma dimensão transversal e não deve acomodar manifestações institucionais sem relação demonstrada com a informação.",
+          "O que foi feito": "A proposição 80 foi retirada (aba Trechos retirados). O mesmo critério foi aplicado a toda a matriz: foram retirados também três trechos da Magnifica Humanitas que tratavam da técnica em geral ou do estatuto da Doutrina Social (§§ 5, 9 e 24). O § 25, que na v1 só se sustentava pela legitimação, foi relido no texto oficial e mantido porque trata do modo de difundir a mensagem (o anúncio). Para representar a encíclica, foram incluídos trechos explicitamente informacionais do texto oficial em português: algoritmos e dados (§ 71), linguagem produzida pela IA (§ 99), respostas prontas (§ 100), transparência dos processos (§ 105), desinformação (§ 132), seleção e amplificação de conteúdos e formação para o uso da IA (§ 137), comunicação da própria Igreja (§ 138) e educação para o uso da IA (§ 140). O Syllabus permanece no corpus pela proposição 79.",
+          "Linhas": "03a; 12a-12k"
+        }
+      ]
+    },
+    "Comparação v1 × v2": {
+      "tipo": "tabela",
+      "titulo": "Comparação entre a matriz v1 (23/11) e a v2 (24/11)",
+      "colunas": [
+        "ID v1",
+        "ID v2",
+        "Documento",
+        "v1: ponto / modo / legitimação (grau)",
+        "v2: ponto / modo / legitimação (grau)",
+        "Situação",
+        "Motivo"
+      ],
+      "registros": [
+        {
+          "ID v1": "01a",
+          "ID v2": "01a",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Participação / Afirma a validade (própria) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Participação / Afirma a validade (própria) (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "01b",
+          "ID v2": "01b",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Controle / Não se aplica (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Controle / Não se aplica (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "01c",
+          "ID v2": "01c",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Controle / Afirma a validade (própria) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Controle / Afirma a validade (própria) (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "02a",
+          "ID v2": "02a",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "02b",
+          "ID v2": "02b",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Controle / Não se aplica (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Controle / Não se aplica (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "03a",
+          "ID v2": "03a",
+          "Documento": "Pio IX. Syllabus errorum",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Disputa / Não se aplica (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Disputa / Não se aplica (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "03b",
+          "ID v2": "—",
+          "Documento": "Pio IX. Syllabus errorum",
+          "v1: ponto / modo / legitimação (grau)": "Não se enquadra / Disputa / Nega validade (de outros) (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "—",
+          "Situação": "Retirada",
+          "Motivo": "Ressalva do orientador: a proposição (conciliação do papado com o progresso, o liberalismo e a civilização moderna) não tem relação demonstrada com a informação. A legitimação, como dimensão transversal, não deve acomodar manifestações institucionais sem essa relação."
+        },
+        {
+          "ID v1": "05a",
+          "ID v2": "05a",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Produção / Controle / Afirma a validade (própria) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Produção / Controle / Afirma a validade (própria) (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "05b",
+          "ID v2": "05b",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Controle / Afirma a validade (própria) (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Controle / Afirma a validade (própria) (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "06a",
+          "ID v2": "06a",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Trechos localizados no original italiano, por seção, como pediu o orientador; classificação mantida."
+        },
+        {
+          "ID v1": "06b",
+          "ID v2": "06b",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Não se enquadra / Afirma a validade (própria) (Duvidosa)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Não se enquadra / Afirma a validade (própria) (Duvidosa)",
+          "Situação": "Mantida",
+          "Motivo": "Trecho localizado no original italiano; classificação mantida."
+        },
+        {
+          "ID v1": "07a",
+          "ID v2": "07a",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Participação / Não se aplica (Duvidosa)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Participação / Não se aplica (Duvidosa)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "07b",
+          "ID v2": "07b",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "07c",
+          "ID v2": "07c",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "07d",
+          "ID v2": "07d",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "v1: ponto / modo / legitimação (grau)": "Produção / Orientação normativa / Não se aplica (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Produção / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "08a",
+          "ID v2": "08a",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "08b",
+          "ID v2": "08b",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "09a",
+          "ID v2": "09a",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Reconhecimento / Reconhece validade externa (Firme)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "09b",
+          "ID v2": "09b",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Provável)",
+          "Situação": "Mantida",
+          "Motivo": "Sem mudança."
+        },
+        {
+          "ID v1": "12a",
+          "ID v2": "—",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Não se enquadra / Disputa / Nega validade (de outros) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "—",
+          "Situação": "Retirada",
+          "Motivo": "Mesmo princípio: o trecho trata da técnica em geral, e não de uma atividade informacional. As definições dos modos referem-se a \"atividades informacionais\"; sem esse objeto, nenhum modo se aplica. O trecho pode continuar no artigo como contexto."
+        },
+        {
+          "ID v1": "12b",
+          "ID v2": "—",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Não se enquadra / Orientação normativa / Não se aplica (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "—",
+          "Situação": "Retirada",
+          "Motivo": "Mesmo princípio: refere-se ao \"poder tecnológico\" em geral. As recomendações explicitamente informacionais da encíclica (§§ 71, 105, 137) passaram a representar essa ação."
+        },
+        {
+          "ID v1": "12c",
+          "ID v2": "—",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Apropriação / Participação / Delimita a própria autoridade (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "—",
+          "Situação": "Retirada",
+          "Motivo": "No texto oficial português, a Doutrina Social «não se traduz num repertório de soluções técnicas» e «se oferece como apoio ao discernimento comum». O trecho descreve o estatuto da Doutrina Social, e não uma atividade informacional; a autodelimitação da autoridade está representada nos §§ 25 e 138."
+        },
+        {
+          "ID v1": "12d",
+          "ID v2": "12a",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Produção / Disputa / Nega validade (de outros) (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Produção / Disputa / Nega validade (de outros) (Provável)",
+          "Situação": "Mantida (renumerada)",
+          "Motivo": "Sem mudança de classificação; nova numeração e trecho no texto oficial em português."
+        },
+        {
+          "ID v1": "12e",
+          "ID v2": "12c",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Provável)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Alterada (renumerada)",
+          "Motivo": "Grau elevado: o texto oficial nomeia explicitamente algoritmos, dados, acesso e visibilidade."
+        },
+        {
+          "ID v1": "12f",
+          "ID v2": "12b",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "Não se enquadra / Não se enquadra / Delimita a própria autoridade (Firme)",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Delimita a própria autoridade (Provável)",
+          "Situação": "Alterada (renumerada)",
+          "Motivo": "Com a leitura do parágrafo inteiro no texto oficial, a relação com a informação ficou demonstrada (o anúncio). A linha deixa de depender só da legitimação, como pede a ressalva do orientador sobre a proposição 80."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "06c",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Participação / Afirma a validade (própria) (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha. Responde à ressalva do orientador: demonstra a pertinência informacional do documento independentemente do reconhecimento."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "06d",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Nega validade (de outros) (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha. Também demonstra a pertinência informacional do documento sem depender do reconhecimento."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "06e",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Disputa / Delimita a autoridade de outros (Duvidosa)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha. Mostra uma ação de legitimação diferente do reconhecimento: a delimitação da competência alheia."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12d",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Produção / Disputa / Nega validade (de outros) (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (produção de linguagem pela IA)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12e",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Orientação normativa / Não se aplica (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (recepção de respostas da IA)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12f",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Produção / Orientação normativa / Não se aplica (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (transparência dos processos que geram resultados)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12g",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Duvidosa)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (desinformação)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12h",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (seleção e amplificação de conteúdos)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12i",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (formação para o uso da IA)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12j",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Circulação / Orientação normativa / Delimita a própria autoridade (Provável)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (comunicação da própria Igreja)."
+        },
+        {
+          "ID v1": "—",
+          "ID v2": "12k",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "v1: ponto / modo / legitimação (grau)": "—",
+          "v2: ponto / modo / legitimação (grau)": "Apropriação / Orientação normativa / Não se aplica (Firme)",
+          "Situação": "Nova",
+          "Motivo": "Nova linha: trecho explicitamente informacional (educação para o uso da IA)."
+        }
+      ]
+    },
+    "Trechos retirados": {
+      "tipo": "tabela",
+      "titulo": "Trechos retirados da matriz na v2 e motivo",
+      "colunas": [
+        "ID v1",
+        "Trecho",
+        "Classificação na v1 (ponto / modo)",
+        "Motivo da retirada"
+      ],
+      "registros": [
+        {
+          "ID v1": "03b",
+          "Trecho": "Syllabus errorum, proposição 80",
+          "Classificação na v1 (ponto / modo)": "Não se enquadra / Disputa",
+          "Motivo da retirada": "Ressalva do orientador: a proposição (conciliação do papado com o progresso, o liberalismo e a civilização moderna) não tem relação demonstrada com a informação. A legitimação, como dimensão transversal, não deve acomodar manifestações institucionais sem essa relação."
+        },
+        {
+          "ID v1": "12a (v1)",
+          "Trecho": "Magnifica Humanitas, § 9 (a técnica não é neutra)",
+          "Classificação na v1 (ponto / modo)": "Não se enquadra / Disputa",
+          "Motivo da retirada": "Mesmo princípio: o trecho trata da técnica em geral, e não de uma atividade informacional. As definições dos modos referem-se a \"atividades informacionais\"; sem esse objeto, nenhum modo se aplica. O trecho pode continuar no artigo como contexto."
+        },
+        {
+          "ID v1": "12b (v1)",
+          "Trecho": "Magnifica Humanitas, § 5 (instrumentos normativos e poder tecnológico)",
+          "Classificação na v1 (ponto / modo)": "Não se enquadra / Orientação normativa",
+          "Motivo da retirada": "Mesmo princípio: refere-se ao \"poder tecnológico\" em geral. As recomendações explicitamente informacionais da encíclica (§§ 71, 105, 137) passaram a representar essa ação."
+        },
+        {
+          "ID v1": "12c (v1)",
+          "Trecho": "Magnifica Humanitas, § 24 (a Doutrina Social como apoio ao discernimento comum)",
+          "Classificação na v1 (ponto / modo)": "Apropriação / Participação",
+          "Motivo da retirada": "No texto oficial português, a Doutrina Social «não se traduz num repertório de soluções técnicas» e «se oferece como apoio ao discernimento comum». O trecho descreve o estatuto da Doutrina Social, e não uma atividade informacional; a autodelimitação da autoridade está representada nos §§ 25 e 138."
+        }
+      ]
+    },
+    "Legenda": {
+      "tipo": "secoes_chave_valor",
+      "titulo": "Legenda: quadro analítico e escalas",
+      "secoes": [
+        {
+          "secao": "MODO DE ATUAÇÃO",
+          "descricao": "Natureza da ação institucional manifestada no trecho, independentemente de sua eficácia histórica.",
+          "itens": [
+            {
+              "chave": "Controle",
+              "valor": "Ação institucional que estabelece determinações obrigatórias sobre atividades informacionais."
+            },
+            {
+              "chave": "Disputa",
+              "valor": "Ação institucional que contesta posições, interpretações ou pretensões de autoridade de outros atores no âmbito das atividades informacionais."
+            },
+            {
+              "chave": "Participação",
+              "valor": "Ação institucional que contribui diretamente para atividades informacionais."
+            },
+            {
+              "chave": "Orientação normativa",
+              "valor": "Ação institucional que estabelece recomendações não obrigatórias sobre atividades informacionais."
+            },
+            {
+              "chave": "Reconhecimento",
+              "valor": "Ação institucional que admite a validade de conhecimentos, interpretações ou autoridades epistêmicas externas."
+            },
+            {
+              "chave": "Não se enquadra",
+              "valor": "A ação, embora relacionada a uma atividade informacional, não corresponde a nenhuma das categorias."
+            }
+          ]
+        },
+        {
+          "secao": "PONTO DA CADEIA",
+          "descricao": null,
+          "itens": [
+            {
+              "chave": "Produção",
+              "valor": "Criação ou elaboração de registros informacionais."
+            },
+            {
+              "chave": "Circulação",
+              "valor": "Reprodução, difusão e disponibilização de registros informacionais."
+            },
+            {
+              "chave": "Apropriação",
+              "valor": "Recepção, interpretação e utilização da informação pelos sujeitos."
+            },
+            {
+              "chave": "Não se enquadra",
+              "valor": "A ação não incide sobre um ponto identificável da cadeia."
+            }
+          ]
+        },
+        {
+          "secao": "LEGITIMAÇÃO",
+          "descricao": "Dimensão transversal, registrada separadamente; só é registrada em trechos cuja relação com a informação está demonstrada. Vocabulário (proposta do autor, a validar):",
+          "itens": [
+            {
+              "chave": "Afirma a validade (própria)",
+              "valor": "Atribui validade a um conhecimento, meio ou juízo da própria Igreja, ou reserva a ela o juízo final."
+            },
+            {
+              "chave": "Nega validade (de outros)",
+              "valor": "Recusa validade a conhecimentos, interpretações ou critérios de outros atores."
+            },
+            {
+              "chave": "Reconhece validade externa",
+              "valor": "Admite a validade de conhecimento ou autoridade externa."
+            },
+            {
+              "chave": "Delimita a própria autoridade",
+              "valor": "Restringe ou relativiza a autoridade epistêmica da própria Igreja."
+            },
+            {
+              "chave": "Delimita a autoridade de outros",
+              "valor": "Restringe a competência de outra instância sem negar a validade do que ela produz (novo na v2; ver 06e)."
+            },
+            {
+              "chave": "Não se aplica",
+              "valor": "A ação não envolve juízo sobre a validade de conhecimentos."
+            }
+          ]
+        },
+        {
+          "secao": "REGRAS METODOLÓGICAS",
+          "descricao": null,
+          "itens": [
+            {
+              "chave": "1",
+              "valor": "A unidade de análise é a ação institucional manifestada no trecho documental, não necessariamente o documento inteiro."
+            },
+            {
+              "chave": "2",
+              "valor": "Os dois eixos são classificados independentemente."
+            },
+            {
+              "chave": "3",
+              "valor": "Uma ação pode receber mais de uma classificação, desde que justificada (uma linha por classificação)."
+            },
+            {
+              "chave": "4",
+              "valor": "É admissível que uma ação não se enquadre nas categorias propostas."
+            },
+            {
+              "chave": "5",
+              "valor": "Não confundir a recomendação de uma atividade com sua efetiva execução."
+            },
+            {
+              "chave": "6",
+              "valor": "Não confundir a natureza de uma ação institucional com sua eficácia histórica."
+            },
+            {
+              "chave": "7",
+              "valor": "Não classificar automaticamente a publicação de um documento como participação."
+            },
+            {
+              "chave": "8 (v2)",
+              "valor": "Só entram na matriz trechos com relação demonstrada com a informação; a legitimação não sustenta, sozinha, a inclusão de um trecho (ressalva do orientador)."
+            }
+          ]
+        },
+        {
+          "secao": "GRAU DE SEGURANÇA",
+          "descricao": "Firme: a classificação decorre das palavras do trecho. Provável: depende de interpretação que outro leitor poderia não fazer. Duvidosa: há duas classificações igualmente defensáveis ou nenhuma categoria se ajusta. Classificação feita por um único codificador.",
+          "itens": []
+        },
+        {
+          "secao": "ESTATUTO DAS CATEGORIAS",
+          "descricao": "As categorias são propostas e ainda estão sendo testadas; não constituem uma teoria geral da mediação institucional.",
+          "itens": []
+        }
+      ]
+    },
+    "Síntese": {
+      "tipo": "multi_tabela",
+      "titulo": "Síntese da matriz v2 (calculada a partir da aba Matriz v2)",
+      "tabelas": [
+        {
+          "titulo": "1. Ponto da cadeia × modo de atuação",
+          "colunas": [
+            "Ponto \\ Modo",
+            "Controle",
+            "Disputa",
+            "Participação",
+            "Orientação normativa",
+            "Reconhecimento",
+            "Não se enquadra",
+            "Total"
+          ],
+          "registros": [
+            {
+              "Ponto \\ Modo": "Produção",
+              "Controle": 1,
+              "Disputa": 2,
+              "Participação": 0,
+              "Orientação normativa": 2,
+              "Reconhecimento": 0,
+              "Não se enquadra": 0,
+              "Total": 5
+            },
+            {
+              "Ponto \\ Modo": "Circulação",
+              "Controle": 2,
+              "Disputa": 1,
+              "Participação": 1,
+              "Orientação normativa": 7,
+              "Reconhecimento": 0,
+              "Não se enquadra": 0,
+              "Total": 11
+            },
+            {
+              "Ponto \\ Modo": "Apropriação",
+              "Controle": 2,
+              "Disputa": 5,
+              "Participação": 2,
+              "Orientação normativa": 3,
+              "Reconhecimento": 3,
+              "Não se enquadra": 1,
+              "Total": 16
+            },
+            {
+              "Ponto \\ Modo": "Não se enquadra",
+              "Controle": 0,
+              "Disputa": 0,
+              "Participação": 0,
+              "Orientação normativa": 0,
+              "Reconhecimento": 0,
+              "Não se enquadra": 0,
+              "Total": 0
+            },
+            {
+              "Ponto \\ Modo": "Total",
+              "Controle": 5,
+              "Disputa": 8,
+              "Participação": 3,
+              "Orientação normativa": 12,
+              "Reconhecimento": 3,
+              "Não se enquadra": 1,
+              "Total": 32
+            }
+          ],
+          "notas": [
+            "Conferência: linhas na Matriz v2: 32"
+          ]
+        },
+        {
+          "titulo": "2. Dimensão da legitimação",
+          "colunas": [
+            "Categoria",
+            "Nº",
+            "%"
+          ],
+          "registros": [
+            {
+              "Categoria": "Afirma a validade (própria)",
+              "Nº": 6,
+              "%": 0.1875
+            },
+            {
+              "Categoria": "Nega validade (de outros)",
+              "Nº": 6,
+              "%": 0.1875
+            },
+            {
+              "Categoria": "Reconhece validade externa",
+              "Nº": 3,
+              "%": 0.09375
+            },
+            {
+              "Categoria": "Delimita a própria autoridade",
+              "Nº": 2,
+              "%": 0.0625
+            },
+            {
+              "Categoria": "Delimita a autoridade de outros",
+              "Nº": 1,
+              "%": 0.03125
+            },
+            {
+              "Categoria": "Não se aplica",
+              "Nº": 14,
+              "%": 0.4375
+            }
+          ]
+        },
+        {
+          "titulo": "3. Grau de segurança",
+          "colunas": [
+            "Categoria",
+            "Nº",
+            "%"
+          ],
+          "registros": [
+            {
+              "Categoria": "Firme",
+              "Nº": 12,
+              "%": 0.375
+            },
+            {
+              "Categoria": "Provável",
+              "Nº": 16,
+              "%": 0.5
+            },
+            {
+              "Categoria": "Duvidosa",
+              "Nº": 4,
+              "%": 0.125
+            }
+          ]
+        },
+        {
+          "titulo": "4. Classificações por documento",
+          "colunas": [
+            "Documento",
+            "Nº doc",
+            "Classificações",
+            "Duvidosas",
+            "Modo \"Não se enquadra\"",
+            "Ponto \"Não se enquadra\""
+          ],
+          "registros": [
+            {
+              "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha (600)",
+              "Nº doc": 1,
+              "Classificações": 3,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie) (03/09/1759)",
+              "Nº doc": 2,
+              "Classificações": 2,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Pio IX. Syllabus errorum (08/12/1864)",
+              "Nº doc": 3,
+              "Classificações": 1,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Pio XII. Humani Generis (encíclica) (12/08/1950)",
+              "Nº doc": 5,
+              "Classificações": 2,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências (22/11/1951)",
+              "Nº doc": 6,
+              "Classificações": 5,
+              "Duvidosas": 2,
+              "Modo \"Não se enquadra\"": 1,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Concílio Vaticano II. Inter Mirifica (decreto) (04/12/1963)",
+              "Nº doc": 7,
+              "Classificações": 4,
+              "Duvidosas": 1,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu) (31/10/1992)",
+              "Nº doc": 8,
+              "Classificações": 2,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução) (22/10/1996)",
+              "Nº doc": 9,
+              "Classificações": 2,
+              "Duvidosas": 0,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            },
+            {
+              "Documento": "Leão XIV. Magnifica Humanitas (encíclica) (15/05/2026)",
+              "Nº doc": 12,
+              "Classificações": 11,
+              "Duvidosas": 1,
+              "Modo \"Não se enquadra\"": 0,
+              "Ponto \"Não se enquadra\"": 0
+            }
+          ]
+        }
+      ]
+    },
+    "Dificuldades": {
+      "tipo": "multi_tabela",
+      "titulo": "Dificuldades, ambiguidades e casos de não aplicação (v2)",
+      "tabelas": [
+        {
+          "secao": "Dificuldades",
+          "colunas": [
+            "Nº",
+            "Dificuldade",
+            "Em que consiste",
+            "Linhas"
+          ],
+          "registros": [
+            {
+              "Nº": 1,
+              "Dificuldade": "Uso de autoridade externa para legitimar a própria doutrina",
+              "Em que consiste": "O concordismo de Pio XII (1951) transfere a validade reconhecida à ciência para uma tese teológica. Nenhum modo capta essa transferência; ela aparece apenas na legitimação.",
+              "Linhas": "06b"
+            },
+            {
+              "Nº": 2,
+              "Dificuldade": "Delimitar a competência alheia: disputa ou reconhecimento?",
+              "Em que consiste": "Ao dizer que a ciência natural declara não poder responder à questão da origem, Pio XII delimita a competência da ciência apoiando-se na própria ciência. O trecho cabe tanto em disputa quanto em reconhecimento; exigiu um valor novo na legitimação.",
+              "Linhas": "06e"
+            },
+            {
+              "Nº": 3,
+              "Dificuldade": "Recomendações dirigidas à própria Igreja",
+              "Em que consiste": "A Magnifica Humanitas recomenda às comunidades cristãs comunicação transparente e anúncio sem imposição. A orientação normativa foi definida para atividades de outros atores; a autorregulação não está prevista.",
+              "Linhas": "12b, 12j"
+            },
+            {
+              "Nº": 4,
+              "Dificuldade": "Constatação × orientação",
+              "Em que consiste": "Vários trechos são diagnósticos (riscos da delegação, desinformação). A orientação aparece numa frase seguinte ou num princípio geral, sem destinatário explícito.",
+              "Linhas": "12e, 12g"
+            },
+            {
+              "Nº": 5,
+              "Dificuldade": "Contestação sem ator identificado",
+              "Em que consiste": "A disputa, pela definição, contesta posições de outros atores. Em alguns trechos, o alvo é uma interpretação difusa (\"afirmações temerárias do passado\") ou uma representação da IA, e não um ator nomeado.",
+              "Linhas": "06d, 12d"
+            },
+            {
+              "Nº": 6,
+              "Dificuldade": "Resultados de IA como registros informacionais",
+              "Em que consiste": "Classificar como produção os textos e resultados gerados pela IA supõe tratá-los como registros informacionais. A definição de produção não diz se o produtor precisa ser humano.",
+              "Linhas": "12d, 12f"
+            },
+            {
+              "Nº": 7,
+              "Dificuldade": "Obrigatoriedade relativa ao destinatário",
+              "Em que consiste": "Normas conciliares e juízos doutrinais obrigam os fiéis, mas não os demais atores. É preciso definir em relação a quem se avalia a obrigatoriedade.",
+              "Linhas": "03a, 07b, 09b"
+            },
+            {
+              "Nº": 8,
+              "Dificuldade": "Objeto da obrigação",
+              "Em que consiste": "Uma condenação doutrinal obriga a rejeitar uma tese, mas não determina nada sobre atividades informacionais. Esses casos foram tratados como disputa.",
+              "Linhas": "03a, 09b"
+            },
+            {
+              "Nº": 9,
+              "Dificuldade": "Afirmação de direito",
+              "Em que consiste": "Reivindicar o direito de usar os meios de comunicação não é recomendação nem execução.",
+              "Linhas": "07a"
+            },
+            {
+              "Nº": 10,
+              "Dificuldade": "Permissão com condições",
+              "Em que consiste": "Permitir uma atividade sob condições obrigatórias foi tratado como controle; a definição fala em \"determinações\".",
+              "Linhas": "05a"
+            },
+            {
+              "Nº": 11,
+              "Dificuldade": "Obrigatoriedade implícita na hierarquia",
+              "Em que consiste": "Na carta de Gregório, a obrigação decorre da relação entre papa e bispo, sem ordem expressa.",
+              "Linhas": "01b, 01c"
+            },
+            {
+              "Nº": 12,
+              "Dificuldade": "Ponto de juízos sobre conteúdos",
+              "Em que consiste": "Juízos sobre o conteúdo de obras ou sobre modos de representar o humano podem ser lidos como produção ou como apropriação.",
+              "Linhas": "02a, 12a"
+            },
+            {
+              "Nº": 13,
+              "Dificuldade": "Justificar ou executar",
+              "Em que consiste": "Quando o documento justifica uma prática (as imagens) ou anuncia uma reinterpretação, a participação depende de ler o próprio texto como execução.",
+              "Linhas": "01a, 06c"
+            },
+            {
+              "Nº": 14,
+              "Dificuldade": "Vocabulário da legitimação",
+              "Em que consiste": "Foi acrescentado \"delimita a autoridade de outros\". Ainda falta um valor para a afirmação de um critério de validade comum (a verdade factual como bem comum, § 132).",
+              "Linhas": "06e, 12g"
+            },
+            {
+              "Nº": 15,
+              "Dificuldade": "Codificador único",
+              "Em que consiste": "A classificação foi feita por uma única pessoa, sem medida de concordância.",
+              "Linhas": "todas"
+            }
+          ]
+        },
+        {
+          "secao": "Dificuldades da v1 resolvidas na v2",
+          "colunas": [
+            "Nº",
+            "Dificuldade da v1",
+            "Situação",
+            "Linhas v2"
+          ],
+          "registros": [
+            {
+              "Nº": 1,
+              "Dificuldade da v1": "Ações dirigidas à técnica em geral (§§ 5 e 9)",
+              "Situação": "Retiradas pelo critério da relação demonstrada com a informação; substituídas por trechos explicitamente informacionais da encíclica.",
+              "Linhas v2": "—"
+            },
+            {
+              "Nº": 2,
+              "Dificuldade da v1": "Trechos mantidos só pela legitimação (Syllabus 80; § 25)",
+              "Situação": "A proposição 80 foi retirada; o § 25 foi relido e mantido pela relação com o anúncio.",
+              "Linhas v2": "12b"
+            },
+            {
+              "Nº": 3,
+              "Dificuldade da v1": "Localização dos trechos de Pio XII em tradução",
+              "Situação": "Trechos localizados no original italiano, por seção.",
+              "Linhas v2": "06a-06e"
+            }
+          ]
+        }
+      ]
+    },
+    "Matriz v1 (23-11)": {
+      "tipo": "tabela",
+      "titulo": "Matriz v1 (23/11/2026) – preservada para comparação, sem alterações",
+      "subtitulo": "Documentos mantidos na Etapa 1 (9); o Nº doc segue a numeração da Etapa 1. Unidade de análise: a ação institucional manifestada no trecho. Os dois eixos (ponto da cadeia e modo de atuação) foram classificados de forma independente; a legitimação é registrada à parte (coluna J). Uma linha por classificação. As colunas N e O comparam com a matriz anterior. Os trechos são os mesmos já conferidos, salvo 06a e 12a, ajustados.",
+      "colunas": [
+        "Nº doc",
+        "ID",
+        "Documento",
+        "Data",
+        "Trecho que fundamenta a análise",
+        "Tradução livre ou texto citado no artigo",
+        "Localização",
+        "Ponto da cadeia informacional",
+        "Modo de atuação",
+        "Legitimação (dimensão transversal)",
+        "Justificativa da classificação",
+        "Grau de segurança",
+        "Dificuldade remanescente",
+        "Classificação anterior (ponto / modo)",
+        "O que mudou e por quê",
+        "Fonte"
+      ],
+      "registros": [
+        {
+          "Nº doc": 1,
+          "ID": "01a",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"For to adore a picture is one thing, but to learn through the story of a picture what is to be adored is another. For what writing presents to readers, this a picture presents to the unlearned who behold, since in it even the ignorant see what they ought to follow; in it the illiterate read. Hence, and chiefly to the nations, a picture is instead of reading.\"",
+          "Tradução livre ou texto citado no artigo": "\"Uma coisa é adorar uma pintura; outra é aprender, pela história da pintura, o que deve ser adorado. Pois o que a escrita oferece aos que leem, a pintura oferece aos iletrados que a contemplam, porque nela até os ignorantes veem o que devem seguir; nela leem os que não conhecem as letras. Por isso, sobretudo para os gentios, a pintura faz as vezes da leitura.\"",
+          "Localização": "Registrum Epistolarum, livro XI, carta 13 na numeração da tradução NPNF (Reg. XI, 10 na edição crítica); parte central da carta.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa da classificação": "O trecho expõe a função que a Igreja atribui às pinturas nas igrejas: dar aos iletrados acesso ao conteúdo das Escrituras (\"in it the illiterate read\"). A ação manifestada é a da própria Igreja, que contribui diretamente para a apropriação desse conteúdo. Na legitimação, o trecho afirma a validade da imagem como meio de aprendizagem, distinta da adoração.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "O trecho justifica uma prática; não a executa. A execução (a presença das pinturas) é pressuposta pela carta. Pela regra \"não confundir recomendação com execução\", seria possível ler o trecho como orientação ao bispo; mantive participação porque o sujeito da prática descrita é a própria Igreja.",
+          "Classificação anterior (ponto / modo)": "Apropriação / Nenhum dos quatro",
+          "O que mudou e por quê": "A nova definição de participação (contribuição direta) acomoda o exercício direto da mediação pela Igreja, que antes não tinha categoria.",
+          "Fonte": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 1,
+          "ID": "01b",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"And indeed in that you forbade them to be adored, we altogether praise you; but we blame you for having broken them.\"",
+          "Tradução livre ou texto citado no artigo": "\"E, de fato, por teres proibido que fossem adoradas, nós te louvamos inteiramente; mas te censuramos por tê-las quebrado.\"",
+          "Localização": "Mesma carta, trecho inicial (repreensão a Sereno).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O papa censura a destruição das imagens: com autoridade hierárquica sobre o bispo, determina que os suportes continuem disponíveis aos fiéis.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "A obrigatoriedade decorre da relação hierárquica (papa e bispo), e não de uma ordem explícita no trecho. É controle exercido dentro da hierarquia, e não sobre outros atores.",
+          "Classificação anterior (ponto / modo)": "Circulação / Controle",
+          "O que mudou e por quê": "Sem mudança de categoria. A ação foi desdobrada (ver 01c) porque os eixos passam a ser classificados de forma independente.",
+          "Fonte": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 1,
+          "ID": "01c",
+          "Documento": "Gregório Magno. Carta a Sereno, bispo de Marselha",
+          "Data": "600",
+          "Trecho que fundamenta a análise": "\"And indeed in that you forbade them to be adored, we altogether praise you; but we blame you for having broken them.\"",
+          "Tradução livre ou texto citado no artigo": "\"E, de fato, por teres proibido que fossem adoradas, nós te louvamos inteiramente; mas te censuramos por tê-las quebrado.\"",
+          "Localização": "Mesma carta, trecho inicial (repreensão a Sereno).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa da classificação": "Ao aprovar a proibição da adoração, o papa fixa o modo legítimo de recepção das imagens (aprender, não adorar): determina como os fiéis devem se apropriar delas.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "Mesma ressalva da 01b quanto à obrigatoriedade implícita.",
+          "Classificação anterior (ponto / modo)": "(incluída na 01b)",
+          "O que mudou e por quê": "Nova linha: a mesma ação incide sobre dois pontos da cadeia, registrados separadamente.",
+          "Fonte": "https://www.newadvent.org/fathers/360211013.htm"
+        },
+        {
+          "Nº doc": 2,
+          "ID": "02a",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "Data": "03/09/1759",
+          "Trecho que fundamenta a análise": "Contexto: \"exundante per effraenem philosophandi, scribendique licentiam fallacium, impiarumque doctrinarum illuvie, fides quoque ipsa [...] impudentissime oppugnatur\". Juízo: \"opus praedictum [...] tamquam continens doctrinam, atque propositiones falsas, perniciosas, & scandolosas, ad incredulitatem, & religionis contemptum inducentes, morum corruptelae, atque impietati viam facile aperientes damnamus, ac reprobamus\".",
+          "Tradução livre ou texto citado no artigo": "Contexto: \"transbordando, pela desenfreada licença de filosofar e de escrever, uma enxurrada de doutrinas falaciosas e ímpias, a própria fé [...] é atacada da maneira mais impudente\". Juízo: \"condenamos e reprovamos a referida obra [...] como contendo doutrina e proposições falsas, perniciosas e escandalosas, que induzem à incredulidade e ao desprezo da religião e abrem facilmente caminho à corrupção dos costumes e à impiedade\".",
+          "Localização": "Corpo do breve (sem numeração): o contexto está no meio do texto (lamento pelos \"Nostra tempora\"); o juízo, na parte dispositiva, logo após \"Motu proprio, atque ex certa scientia\".",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "O breve qualifica as proposições da obra como falsas e indutoras de incredulidade e a situa numa \"licença desenfreada de filosofar e de escrever\" que ataca a fé. Contesta as posições e a pretensão de autoridade dos enciclopedistas e orienta como a obra deve ser recebida pelos fiéis.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "O ponto também poderia ser produção (o juízo incide sobre o conteúdo elaborado por outros). Escolhi apropriação porque o juízo se dirige à recepção da obra pelos fiéis.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Disputa (provável)",
+          "O que mudou e por quê": "A legitimação passa à dimensão transversal. A disputa deixa de depender da eficácia histórica (falta de meios para impedir a obra na França): decorre do conteúdo do juízo, que contesta as posições de outros atores.",
+          "Fonte": "https://encyclopedie.uchicago.edu/conflicts-surrounding-the-encyclop%C3%A9die/Encyclical%20of%20Pope%20Clement%20XIII%20Ut%20Primum (texto latino transcrito pela ARTFL; PDF enviado pelo autor em 16/11/2026)"
+        },
+        {
+          "Nº doc": 2,
+          "ID": "02b",
+          "Documento": "Clemente XIII. Breve Ut primum (condenação da Encyclopédie)",
+          "Data": "03/09/1759",
+          "Trecho que fundamenta a análise": "\"ipsumque legi, retineri, & quocumque etiam idiomate describi prohibemus omnibus & singulis Christifidelibus [...] sub poena excommunicationis majoris quoad personas saeculares, quo vero ad Ecclesiasticas, etiam regulares sub poena suspensionis a Divinis ipso facto [...] incurrendis\"; \"Mandantes omnibus & singulis Christifidelibus [...] qui ejusdem opus apud se habuerint [...] locorum Ordinariis, vel haereticae pravitatis Inquisitoribus, seù eorum Vicariis tradere teneantur, qui exempla sibi tradita illico flammis abolenda curent.\" \"opus praedictum ubicumque, & quocumque idiomate, etiam cum notis, seu declarationibus, ac correctionibus quibuscumque hactenus impressum, aut imposterum imprimendum [...] damnamus\"; \"[...] & quocumque etiam idiomate describi prohibemus\".",
+          "Tradução livre ou texto citado no artigo": "\"e proibimos a todos e a cada um dos fiéis que ela seja lida, conservada ou copiada em qualquer língua [...] sob pena de excomunhão maior, para os leigos, e, para os eclesiásticos, mesmo regulares, de suspensão a divinis, incorridas ipso facto\"; \"ordenando a todos e a cada um dos fiéis [...] que tiverem consigo a obra [...] que sejam obrigados a entregá-la aos Ordinários locais ou aos Inquisidores da depravação herética, ou a seus vigários, que cuidem de destruir imediatamente pelo fogo os exemplares entregues.\" \"condenamos a referida obra, onde quer que e em qualquer língua, mesmo com notas, declarações ou correções quaisquer, já impressa ou que venha a ser impressa\"; \"[...] e proibimos que seja copiada em qualquer língua\".",
+          "Localização": "Parte dispositiva, logo após o juízo de condenação; cláusula seguida de \"In contrarium facientibus non obstantibus quibuscumque\".",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O breve proíbe ler, conservar e copiar a obra em qualquer língua, inclusive edições futuras e anotadas, e obriga a entregar os exemplares para que sejam queimados, sob pena de excomunhão ou suspensão. São determinações obrigatórias sobre a reprodução e a disponibilização da obra.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Nenhuma quanto à classificação. A obrigatoriedade vale para os fiéis, que estão sujeitos às penas canônicas.",
+          "Classificação anterior (ponto / modo)": "Circulação / Controle (02b) e Produção / Controle (02c)",
+          "O que mudou e por quê": "Linhas fundidas: pela nova definição, a reprodução (cópia, edições futuras) pertence à circulação, e não à produção.",
+          "Fonte": "https://encyclopedie.uchicago.edu/conflicts-surrounding-the-encyclop%C3%A9die/Encyclical%20of%20Pope%20Clement%20XIII%20Ut%20Primum (texto latino transcrito pela ARTFL; PDF enviado pelo autor em 16/11/2026)"
+        },
+        {
+          "Nº doc": 3,
+          "ID": "03a",
+          "Documento": "Pio IX. Syllabus errorum",
+          "Data": "08/12/1864",
+          "Trecho que fundamenta a análise": "Proposição condenada: \"Moreover, it is false that the civil liberty of every form of worship, and the full power, given to all, of overtly and publicly manifesting any opinions whatsoever and thoughts, conduce more easily to corrupt the morals and minds of the people, and to propagate the pest of indifferentism.\"",
+          "Tradução livre ou texto citado no artigo": "Proposição condenada: \"Além disso, é falso que a liberdade civil de todo culto e o pleno poder, concedido a todos, de manifestar aberta e publicamente quaisquer opiniões e pensamentos conduzam mais facilmente à corrupção dos costumes e dos espíritos dos povos e à propagação da peste do indiferentismo.\"",
+          "Localização": "Seção X (\"Errors having reference to modern liberalism\"), proposição 79.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "Ao condenar a tese de que a livre manifestação pública de opiniões não corrompe os costumes, o documento contesta uma posição do liberalismo sobre a circulação das ideias. Não estabelece nenhuma determinação sobre essa circulação.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "A condenação obriga os fiéis a rejeitar a proposição, mas não determina nada sobre atividades informacionais (não proíbe publicar nem ler). Por isso a classificei como disputa, e não como controle. É preciso confirmar se o critério da obrigatoriedade se aplica à atividade informacional ou à adesão doutrinal.",
+          "Classificação anterior (ponto / modo)": "Circulação / Disputa (provável)",
+          "O que mudou e por quê": "Sem mudança de categoria; a dúvida entre controle e disputa passa a ser decidida pelo objeto da obrigação, e não pela eficácia histórica.",
+          "Fonte": "https://paris19.sitehost.iu.edu/Day10%20Culture%20Wars/Syllabus_of_Errors.html (mesma tradução da edição EWTN citada no artigo)"
+        },
+        {
+          "Nº doc": 3,
+          "ID": "03b",
+          "Documento": "Pio IX. Syllabus errorum",
+          "Data": "08/12/1864",
+          "Trecho que fundamenta a análise": "Proposição condenada: \"The Roman Pontiff can, and ought to, reconcile himself, and come to terms with progress, liberalism and modern civilization.\"",
+          "Tradução livre ou texto citado no artigo": "Proposição condenada: \"O Romano Pontífice pode e deve reconciliar-se e transigir com o progresso, o liberalismo e a civilização moderna.\"",
+          "Localização": "Seção X, proposição 80 (última do Syllabus).",
+          "Ponto da cadeia informacional": "Não se enquadra",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "A condenação da conciliação com o progresso, o liberalismo e a civilização moderna contesta a pretensão dessas instâncias de servir como critério de validade.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "O trecho não trata de nenhuma atividade informacional: permanece na matriz apenas pela dimensão da legitimação.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Disputa",
+          "O que mudou e por quê": "Com a legitimação fora do eixo da cadeia, o trecho não corresponde a nenhum ponto.",
+          "Fonte": "https://paris19.sitehost.iu.edu/Day10%20Culture%20Wars/Syllabus_of_Errors.html (mesma tradução da edição EWTN citada no artigo)"
+        },
+        {
+          "Nº doc": 5,
+          "ID": "05a",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "Data": "12/08/1950",
+          "Trecho que fundamenta a análise": "§ 36: o Magistério não proíbe a pesquisa sobre a doutrina da evolução \"in as far as it inquires into the origin of the human body as [...] arising from already existing and living matter\", pois \"the Catholic faith demands us to hold that they [as almas] are immediately created by God\".",
+          "Tradução livre ou texto citado no artigo": "§ 36: o Magistério não proíbe a pesquisa \"enquanto investiga a origem do corpo humano como [...] proveniente de matéria viva já existente\", pois \"a fé católica nos obriga a sustentar que as almas são criadas imediatamente por Deus\".",
+          "Localização": "§ 36 (DH 3896).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa da classificação": "O documento permite a pesquisa e a discussão sobre a evolução do corpo humano, mas sob condições doutrinais obrigatórias (a criação imediata das almas). Estabelece o que os católicos podem pesquisar e sustentar.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "É uma permissão com condições, e não uma proibição. Classifiquei como controle porque as condições são obrigatórias para os destinatários.",
+          "Classificação anterior (ponto / modo)": "Apropriação / Regulação",
+          "O que mudou e por quê": "Pelo critério da obrigatoriedade, o que era \"regulação\" passa a controle. O ponto passa a produção porque o objeto da determinação é a pesquisa e a discussão.",
+          "Fonte": "https://inters.org/node/452 (tradução inglesa de DH 3896-3897; o artigo cita a versão portuguesa do vatican.va)"
+        },
+        {
+          "Nº doc": 5,
+          "ID": "05b",
+          "Documento": "Pio XII. Humani Generis (encíclica)",
+          "Data": "12/08/1950",
+          "Trecho que fundamenta a análise": "§ 36: \"provided that all are ready to yield to the judgment of the Church\". § 37 (sobre o poligenismo): \"the sons of the Church in no way enjoy such freedom\".",
+          "Tradução livre ou texto citado no artigo": "§ 36: \"desde que todos estejam dispostos a submeter-se ao juízo da Igreja\". § 37: \"os filhos da Igreja de modo algum gozam de tal liberdade\".",
+          "Localização": "§ 36, cláusula final, e § 37, primeira frase (DH 3896-3897).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Controle",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa da classificação": "O documento reserva à Igreja o juízo final e nega aos fiéis a liberdade de aderir ao poligenismo: determina o que pode ser tomado como verdadeiro.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "A obrigação vale para os fiéis, e não para a comunidade científica.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Controle",
+          "O que mudou e por quê": "A legitimação passa à coluna própria; o ponto passa a apropriação (adesão dos fiéis).",
+          "Fonte": "https://inters.org/node/452 (tradução inglesa de DH 3896-3897; o artigo cita a versão portuguesa do vatican.va)"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06a",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "¶ 46: \"modern scholars in these fields regard the idea of the creation of the universe as entirely compatible with their scientific conceptions\". ¶ 50: \"it has confirmed the contingency of the universe\".",
+          "Tradução livre ou texto citado no artigo": "¶ 46: \"os estudiosos modernos desses campos consideram a ideia da criação do universo inteiramente compatível com suas concepções científicas\". ¶ 50: \"[a ciência] confirmou a contingência do universo\".",
+          "Localização": "¶ 46 e ¶ 50 (numeração da edição EWTN).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa da classificação": "O papa admite a validade de resultados e de juízos da comunidade científica e os incorpora ao próprio discurso.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "O reconhecimento vem com reservas expressas no próprio discurso (¶ 36: \"presented with all due reservations\"; ¶ 45: \"not an absolute proof of creation in time\").",
+          "Classificação anterior (ponto / modo)": "Apropriação / Nenhum dos quatro (06b)",
+          "O que mudou e por quê": "A nova categoria \"reconhecimento\" acomoda o trecho.",
+          "Fonte": "https://www.ewtn.com/catholicism/library/proofs-for-the-existence-of-god-in-the-light-of-modern-natural-science-8950 (numeração 1-57 da edição EWTN)"
+        },
+        {
+          "Nº doc": 6,
+          "ID": "06b",
+          "Documento": "Pio XII. Discurso Un'Ora à Pontifícia Academia das Ciências",
+          "Data": "22/11/1951",
+          "Trecho que fundamenta a análise": "¶ 51: \"Hence, creation took place in time. Therefore, there is a Creator. Therefore, God exists!\"",
+          "Tradução livre ou texto citado no artigo": "¶ 51: \"Portanto, a criação ocorreu no tempo. Logo, há um Criador. Logo, Deus existe!\"",
+          "Localização": "¶ 51 (edição EWTN).",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Não se enquadra",
+          "Legitimação (dimensão transversal)": "Afirma a validade (própria)",
+          "Justificativa da classificação": "O papa transfere a validade reconhecida aos resultados científicos para uma tese teológica.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade remanescente": "Nenhuma categoria capta o uso da autoridade de outros atores para legitimar a própria doutrina (concordismo). O reconhecimento está na 06a; a transferência só aparece na dimensão da legitimação.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Nenhum dos quatro (06a)",
+          "O que mudou e por quê": "Continua sem modo correspondente; a dificuldade agora é mais precisa.",
+          "Fonte": "https://www.ewtn.com/catholicism/library/proofs-for-the-existence-of-god-in-the-light-of-modern-natural-science-8950 (numeração 1-57 da edição EWTN)"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07a",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 3: \"an inherent right of the Church to have at its disposal and to employ any of these media\".",
+          "Tradução livre ou texto citado no artigo": "§ 3: \"um direito inerente da Igreja de dispor de qualquer desses meios e de utilizá-los\".",
+          "Localização": "§ 3.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O decreto afirma o direito da Igreja de dispor dos meios de comunicação e de usá-los, isto é, de contribuir diretamente para a circulação.",
+          "Grau de segurança": "Duvidosa",
+          "Dificuldade remanescente": "O trecho afirma um direito; não executa a ação. Pela regra \"não confundir recomendação com execução\", a afirmação de um direito não é contribuição direta. A alternativa é \"não se enquadra\": a tipologia não tem categoria para reivindicação de direitos.",
+          "Classificação anterior (ponto / modo)": "Circulação / Participação (firme)",
+          "O que mudou e por quê": "Grau rebaixado pela regra que separa recomendação de execução.",
+          "Fonte": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07b",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 5: \"men have a right to information\" [...] \"the news itself that is communicated should always be true and complete\". § 6: \"all must hold to the absolute primacy of the objective moral order\".",
+          "Tradução livre ou texto citado no artigo": "§ 5: \"os homens têm direito à informação\" [...] \"a própria notícia comunicada deve ser sempre verdadeira e completa\". § 6: \"todos devem sustentar a primazia absoluta da ordem moral objetiva\".",
+          "Localização": "§ 5 e § 6.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O decreto estabelece critérios (veracidade, integridade, primazia da ordem moral) para quem produz e difunde notícias, sem prever determinações sancionáveis.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "Para os católicos, as normas conciliares têm autoridade doutrinal; para os comunicadores em geral, são recomendações. A obrigatoriedade depende do destinatário considerado.",
+          "Classificação anterior (ponto / modo)": "Circulação / Regulação",
+          "O que mudou e por quê": "\"Regulação\" passa a \"orientação normativa\".",
+          "Fonte": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07c",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 12: o poder civil tem \"the duty of protecting and safeguarding true and just freedom of information\" e deve \"exercise a fitting and careful watch lest grave damage befall public morals\"; \"Such vigilance in no wise restricts the freedom of individuals or groups\".",
+          "Tradução livre ou texto citado no artigo": "§ 12: o poder civil tem \"o dever de proteger e salvaguardar a verdadeira e justa liberdade de informação\" e deve \"exercer uma vigilância adequada e cuidadosa para que os costumes públicos não sofram grave dano\"; \"tal vigilância de modo algum restringe a liberdade dos indivíduos ou grupos\".",
+          "Localização": "§ 12.",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "A Igreja não determina nada ao Estado: recomenda-lhe proteger a liberdade de informação e exercer vigilância. A ação recomendada (vigilância estatal) seria controle, mas o que se classifica é a ação da Igreja, que é uma recomendação.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Nenhuma quanto à classificação.",
+          "Classificação anterior (ponto / modo)": "Circulação / Regulação (duvidosa)",
+          "O que mudou e por quê": "A dúvida (controle indireto delegado ao Estado) se resolve pela regra que separa a recomendação de sua execução.",
+          "Fonte": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 7,
+          "ID": "07d",
+          "Documento": "Concílio Vaticano II. Inter Mirifica (decreto)",
+          "Data": "04/12/1963",
+          "Trecho que fundamenta a análise": "§ 14: \"a truly Catholic press should be set up and encouraged\"; o decreto também recomenda apoiar \"the production and showing of films that have value as decent entertainment\".",
+          "Tradução livre ou texto citado no artigo": "§ 14: \"deve-se criar e estimular uma imprensa verdadeiramente católica\"; e apoiar \"a produção e a exibição de filmes que tenham valor como entretenimento digno\".",
+          "Localização": "§ 14.",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O decreto recomenda criar e estimular uma imprensa católica e apoiar a produção de filmes; não executa essa produção.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Nenhuma quanto à classificação.",
+          "Classificação anterior (ponto / modo)": "Produção / Participação",
+          "O que mudou e por quê": "Pela regra que separa recomendação de execução, a recomendação de produzir deixa de ser participação.",
+          "Fonte": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+        },
+        {
+          "Nº doc": 8,
+          "ID": "08a",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "Data": "31/10/1992",
+          "Trecho que fundamenta a análise": "§ 9: \"die weitergehende Auseinandersetzung erst 1820, und zwar mit dem Imprimatur für das Werk des Kanonikus Settele, geendet hat\". § 12: \"Der Irrtum der Theologen von damals bestand dagegen am Festhalten an der Zentralstellung der Erde\".",
+          "Tradução livre ou texto citado no artigo": "§ 9: \"o debate mais amplo só terminou em 1820, com o imprimatur para a obra do cônego Settele\". § 12: \"o erro dos teólogos de então consistiu, ao contrário, em apegar-se à posição central da Terra\".",
+          "Localização": "§ 9 e § 12.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa da classificação": "O papa admite o erro dos teólogos que se apegaram ao geocentrismo e reconhece que a questão foi resolvida fora da Igreja: admite a validade de um conhecimento externo.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Nenhuma quanto à classificação. O § 9 registra que o caso terminou com um imprimatur (1820), um ato de controle da circulação; esse ato é narrado, não praticado pelo documento.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Nenhum dos quatro",
+          "O que mudou e por quê": "A nova categoria \"reconhecimento\" acomoda o trecho.",
+          "Fonte": "Tradução alemã do discurso (Universidade de Friburgo): https://unifr.ch/orthodoxia/de/assets/public/Lehre/Galilei - FS2022/Johannes-Paul-II_Galilei.pdf ; o artigo cita o original italiano do vatican.va"
+        },
+        {
+          "Nº doc": 8,
+          "ID": "08b",
+          "Documento": "João Paulo II. Discurso à Pontifícia Academia das Ciências (caso Galileu)",
+          "Data": "31/10/1992",
+          "Trecho que fundamenta a análise": "§ 10: \"Ein tragisches gegenseitiges Unverständnis wurde als Folge eines grundsätzlichen Gegensatzes von Wissen und Glauben hingestellt\".",
+          "Tradução livre ou texto citado no artigo": "§ 10: \"Uma trágica incompreensão recíproca foi apresentada como consequência de uma oposição fundamental entre saber e fé\".",
+          "Localização": "§ 10.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "O papa contesta a interpretação do caso Galileu como prova de uma oposição de princípio entre saber e fé.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "A disputa incide sobre uma interpretação histórica (a memória do caso), e não sobre o conhecimento científico. Classifiquei o ponto como apropriação (interpretação de um episódio), mas ele não envolve registros informacionais específicos.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Disputa",
+          "O que mudou e por quê": "A legitimação passa à coluna própria; o ponto passa a apropriação.",
+          "Fonte": "Tradução alemã do discurso (Universidade de Friburgo): https://unifr.ch/orthodoxia/de/assets/public/Lehre/Galilei - FS2022/Johannes-Paul-II_Galilei.pdf ; o artigo cita o original italiano do vatican.va"
+        },
+        {
+          "Nº doc": 9,
+          "ID": "09a",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "Data": "22/10/1996",
+          "Trecho que fundamenta a análise": "§ 4: \"new knowledge has led to the recognition of the theory of evolution as more than a hypothesis\".",
+          "Tradução livre ou texto citado no artigo": "§ 4: \"novos conhecimentos levaram ao reconhecimento da teoria da evolução como mais que uma hipótese\".",
+          "Localização": "§ 4.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Reconhecimento",
+          "Legitimação (dimensão transversal)": "Reconhece validade externa",
+          "Justificativa da classificação": "O papa admite que novos conhecimentos elevaram a teoria da evolução acima do estatuto de hipótese: reconhece a validade de um conhecimento produzido pela comunidade científica.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Há duas traduções inglesas em circulação; a edição citada no artigo traz a forma usada aqui.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Nenhum dos quatro",
+          "O que mudou e por quê": "A nova categoria \"reconhecimento\" acomoda o trecho.",
+          "Fonte": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/JPII-Truth-Cannot-Contradict-Truth.pdf (edição citada no artigo)"
+        },
+        {
+          "Nº doc": 9,
+          "ID": "09b",
+          "Documento": "João Paulo II. Mensagem à Pontifícia Academia das Ciências (evolução)",
+          "Data": "22/10/1996",
+          "Trecho que fundamenta a análise": "§ 5: teorias que \"consider the spirit as emerging from the forces of living matter\" [...] são incompatíveis com a verdade sobre o homem.",
+          "Tradução livre ou texto citado no artigo": "§ 5: teorias que \"consideram o espírito como emergente das forças da matéria viva\" [...] são incompatíveis com a verdade sobre o homem.",
+          "Localização": "§ 5.",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "O documento contesta as interpretações filosóficas materialistas da evolução, declarando-as incompatíveis com a verdade sobre o homem.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "Se a declaração de incompatibilidade for tomada como determinação doutrinal obrigatória para os fiéis, a classificação seria controle. A mensagem a uma academia, porém, não tem forma dispositiva.",
+          "Classificação anterior (ponto / modo)": "Apropriação / Regulação",
+          "O que mudou e por quê": "\"Regulação\" deixa de existir; pela nova definição, contestar interpretações de outros atores é disputa.",
+          "Fonte": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/JPII-Truth-Cannot-Contradict-Truth.pdf (edição citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12a",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 9: technology \"is never neutral, because it takes on the characteristics of those who devise, finance, regulate and use it.\"",
+          "Tradução livre ou texto citado no artigo": "Texto citado no artigo (versão portuguesa): § 9, \"não é neutra, porque tem o rosto daqueles que a concebem, financiam, regulam e utilizam\".",
+          "Localização": "§ 9.",
+          "Ponto da cadeia informacional": "Não se enquadra",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "O trecho contesta a tese da neutralidade da técnica, atribuindo seu caráter a quem a concebe, financia, regula e usa.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "O trecho trata da tecnologia em geral, e não de registros informacionais. O eixo da cadeia não capta ações dirigidas à tecnologia como tal. É preciso decidir se os sistemas de IA serão tratados como produtores de registros (e então o ponto seria produção).",
+          "Classificação anterior (ponto / modo)": "Toda a cadeia / Regulação",
+          "O que mudou e por quê": "A categoria \"toda a cadeia\" deixa de existir; o trecho é diagnóstico e contestador, e não normativo.",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12b",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 5: \"It now falls to us to face the challenges of our time with clarity of thought and responsibility.\" A frase seguinte pede \"adequate regulatory tools capable of upholding justice and curbing the distorting effects of technological power\".",
+          "Tradução livre ou texto citado no artigo": "§ 5: \"Cabe agora a nós enfrentar os desafios do nosso tempo com clareza de pensamento e responsabilidade\"; pede \"instrumentos regulatórios adequados, capazes de garantir a justiça e conter os efeitos distorcivos do poder tecnológico\".",
+          "Localização": "§ 5.",
+          "Ponto da cadeia informacional": "Não se enquadra",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "A encíclica pede instrumentos regulatórios para conter os efeitos do poder tecnológico. É uma recomendação dirigida a terceiros (Estados, organismos internacionais), sem caráter obrigatório.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Firme quanto ao modo. O ponto não se enquadra: o trecho se refere ao \"poder tecnológico\", e não a uma atividade informacional específica (mesma dificuldade da 12a).",
+          "Classificação anterior (ponto / modo)": "Toda a cadeia / Regulação",
+          "O que mudou e por quê": "\"Regulação\" passa a \"orientação normativa\"; \"toda a cadeia\" deixa de existir.",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12c",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 24: a Doutrina Social \"does not amount to a repertoire of technical solutions or an economic or political model to be set against others\" e \"does not claim to supplant the responsibilities of politics or institutions, but offers itself as a foundation for collective discernment\".",
+          "Tradução livre ou texto citado no artigo": "§ 24: a Doutrina Social \"não constitui um repertório de soluções técnicas nem um modelo econômico ou político a contrapor a outros\" e \"não pretende substituir as responsabilidades da política ou das instituições, mas oferece-se como fundamento para o discernimento coletivo\".",
+          "Localização": "§ 24 (ver também § 27: a Doutrina Social \"is not a handbook of principles and norms to be applied, but a process of shared discernment\").",
+          "Ponto da cadeia informacional": "Apropriação",
+          "Modo de atuação": "Participação",
+          "Legitimação (dimensão transversal)": "Delimita a própria autoridade",
+          "Justificativa da classificação": "A encíclica define a própria ação como contribuição a um discernimento coletivo, e não como norma: oferece-se como fundamento para a interpretação compartilhada dos efeitos da IA.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "Pela regra \"não classificar a publicação como participação\", a classificação não decorre de o documento ter sido publicado, mas da autodescrição contida no trecho. Ainda assim, há uma alternativa: orientação normativa (critérios oferecidos ao discernimento).",
+          "Classificação anterior (ponto / modo)": "Legitimação / Participação (duvidosa)",
+          "O que mudou e por quê": "Com o critério da obrigatoriedade, a fronteira com a antiga \"regulação\" ficou mais clara; a autolimitação passa à coluna da legitimação.",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12d",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 10: alerta contra \"the pretense that a single language — even a digital one — can translate everything [...] into data and performance\".",
+          "Tradução livre ou texto citado no artigo": "Texto citado no artigo (versão portuguesa): \"pretensão de uma linguagem única – mesmo digital – dedicada a traduzir tudo em dados e desempenhos\".",
+          "Localização": "§ 10 (imagem de Babel).",
+          "Ponto da cadeia informacional": "Produção",
+          "Modo de atuação": "Disputa",
+          "Legitimação (dimensão transversal)": "Nega validade (de outros)",
+          "Justificativa da classificação": "A encíclica contesta a pretensão de traduzir tudo em dados e desempenhos, isto é, um modo de elaborar registros sobre o humano.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "O ponto poderia ser apropriação (o modo de interpretar o humano). Escolhi produção porque a pretensão criticada é a de converter a realidade em dados.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Disputa",
+          "O que mudou e por quê": "A legitimação passa à coluna própria; o ponto passa a produção.",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12e",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 71: \"The principle of subsidiarity applies especially in the context of the digital revolution.\" O nível mais alto no espaço digital não é o Estado, mas \"major economic and technological actors that exercise de facto power over the conditions of everyday life\".",
+          "Tradução livre ou texto citado no artigo": "§ 71: \"O princípio da subsidiariedade aplica-se especialmente no contexto da revolução digital\"; o nível mais alto é ocupado por \"grandes atores econômicos e tecnológicos que exercem poder de fato sobre as condições da vida cotidiana\".",
+          "Localização": "§ 71 (primeiras frases; a terceira, sobre acesso, visibilidade e interação, foi lida em paráfrase).",
+          "Ponto da cadeia informacional": "Circulação",
+          "Modo de atuação": "Orientação normativa",
+          "Legitimação (dimensão transversal)": "Não se aplica",
+          "Justificativa da classificação": "O trecho reconhece que grandes atores econômicos e tecnológicos definem as condições de acesso e de visibilidade e propõe aplicar a esse nível o princípio da subsidiariedade, sem caráter obrigatório.",
+          "Grau de segurança": "Provável",
+          "Dificuldade remanescente": "O trecho é sobretudo diagnóstico; a orientação decorre do princípio invocado.",
+          "Classificação anterior (ponto / modo)": "Circulação / Regulação",
+          "O que mudou e por quê": "\"Regulação\" passa a \"orientação normativa\".",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        },
+        {
+          "Nº doc": 12,
+          "ID": "12f",
+          "Documento": "Leão XIV. Magnifica Humanitas (encíclica)",
+          "Data": "15/05/2026",
+          "Trecho que fundamenta a análise": "§ 25: \"the truth is a gift to be shared, not a possession to be monopolized\".",
+          "Tradução livre ou texto citado no artigo": "§ 25: \"a verdade é um dom a ser partilhado, e não uma posse a ser monopolizada\".",
+          "Localização": "§ 25, primeira frase. O parágrafo recorda o exame de consciência proposto por João Paulo II sobre a intolerância aceita em nome da verdade (paráfrase).",
+          "Ponto da cadeia informacional": "Não se enquadra",
+          "Modo de atuação": "Não se enquadra",
+          "Legitimação (dimensão transversal)": "Delimita a própria autoridade",
+          "Justificativa da classificação": "A renúncia ao monopólio da verdade não é uma ação sobre atividades informacionais: é uma delimitação da própria autoridade epistêmica, captada apenas pela dimensão da legitimação.",
+          "Grau de segurança": "Firme",
+          "Dificuldade remanescente": "Mostra a utilidade de registrar a legitimação separadamente: sem essa coluna, o trecho ficaria fora da matriz.",
+          "Classificação anterior (ponto / modo)": "Legitimação / Participação",
+          "O que mudou e por quê": "Com a legitimação fora do eixo, o trecho não corresponde a nenhum ponto nem a nenhum modo.",
+          "Fonte": "https://www.cbcew.org.uk/wp-content/uploads/sites/3/2026/05/Magnifica-Humanitas-EN.pdf (versão inglesa oficial; mesma numeração da versão portuguesa citada no artigo)"
+        }
+      ]
+    }
+  }
+}
